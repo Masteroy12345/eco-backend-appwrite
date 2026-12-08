@@ -1,0 +1,81 @@
+{
+  "projectId": "6b0e8422001e741bee56",
+  "projectName": "ECO-RESPONSABLE",
+  "endpoint": "https://appwrite.kernelforge.codes/v1",
+  "databases": [
+    {
+      "$id": "eco_db",
+      "name": "EcoResponsableDB",
+      "collections": [
+        {
+          "$id": "users_profiles",
+          "name": "Users Profiles (Citoyen, Agent, Entreprise, Mairie)"
+        },
+        {
+          "$id": "incidents",
+          "name": "Signalements Citoyens (3G/4G & USSD)"
+        },
+        {
+          "$id": "collection_points",
+          "name": "Points de Collecte & Hub Valorisation"
+        },
+        {
+          "$id": "routes_hysacam",
+          "name": "Tournées Ramifiées HYSACAM (T-012, T-014, T-016)"
+        },
+        {
+          "$id": "trucks_telemetry",
+          "name": "Télémétrie GPS Temps Réel des Bennes"
+        },
+        {
+          "$id": "waste_lots_marketplace",
+          "name": "Lots Matières Recyclées & Bourse BTP"
+        },
+        {
+          "$id": "eco_credits_ledger",
+          "name": "Grand Livre Éco-Crédits & Retraits MoMo/OM"
+        },
+        {
+          "$id": "mrv_carbon_reports",
+          "name": "Rapports MRV Carbone & Traçabilité"
+        }
+      ]
+    }
+  ],
+  "buckets": [
+    {
+      "$id": "incident_photos",
+      "name": "Photos Signalements Terrain"
+    },
+    {
+      "$id": "lot_photos",
+      "name": "Photos Lots Marketplace & BTP"
+    },
+    {
+      "$id": "mrv_certificates",
+      "name": "Certificats MRV & Bordereaux Pesée"
+    }
+  ],
+  "functions": [
+    {
+      "$id": "ussd-webhook",
+      "name": "Passerelle USSD *123# & SMS",
+      "runtime": "node-18.0"
+    },
+    {
+      "$id": "momo-payout",
+      "name": "Conversion Éco-Crédits MTN MoMo / Orange Money",
+      "runtime": "node-18.0"
+    },
+    {
+      "$id": "dispatch-osrm",
+      "name": "Optimisation Tournées HYSACAM (OSRM)",
+      "runtime": "node-18.0"
+    },
+    {
+      "$id": "mrv-calculator",
+      "name": "Calcul Tonnes Détournées & CO2 Évité (MRV)",
+      "runtime": "node-18.0"
+    }
+  ]
+}
