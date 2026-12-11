@@ -2,10 +2,11 @@
   "name": "eco-backend-appwrite",
   "version": "1.0.0",
   "type": "module",
-  "description": "Backend Appwrite Éco-Responsable (BDD, Storage, Cloud Functions, Seed Yaoundé)",
+  "description": "Backend Appwrite \u00c9co-Responsable (BDD, Storage, Cloud Functions, Seed Yaound\u00e9)",
   "scripts": {
     "setup:appwrite": "node scripts/setup-appwrite.mjs",
-    "validate": "node --check scripts/setup-appwrite.mjs && node --check functions/ussd-webhook/src/main.js && node --check functions/momo-payout/src/main.js && node --check functions/dispatch-osrm/src/main.js && node --check functions/mrv-calculator/src/main.js"
+    "validate": "node --check scripts/setup-appwrite.mjs && node --check functions/ussd-webhook/src/main.js && node --check functions/momo-payout/src/main.js && node --check functions/dispatch-osrm/src/main.js && node --check functions/mrv-calculator/src/main.js && node --check scripts/seed-appwrite.mjs",
+    "seed:appwrite": "node scripts/seed-appwrite.mjs"
   },
   "dependencies": {
     "node-appwrite": "^14.1.0"
